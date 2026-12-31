@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Friendship Memories ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <nav>
+    <h2>Mohamed's Friendship Memories ❤️</h2>
+
+    <div class="language-buttons">
+        <button onclick="changeLanguage('en')">English 🇬🇧</button>
+        <button onclick="changeLanguage('ar')">العربية 🇸🇩</button>
+    </div>
+</nav>
+
+    <section class="hero">
+
+        <div class="content">
+
+            <p class="small-text">A LITTLE MESSAGE FOR YOU</p>
+
+           <h1 class="main-title">
+    If You Are Here,
+    <span>You Matter to Me. ❤️</span>
+</h1>
+
+            <p class="description">
+                Maybe I don't say it often,
+                but having you in my life means a lot.
+
+                This little website is dedicated to
+                the people who made my journey special.
+
+                Thank you for being part of my story.
+            </p>
+
+            <button onclick="startMemories()">
+                Share Your Memories ❤️
+            </button>
+
+        </div>
+
+    </section>
+<section class="memories" id="memories">
+
+    <h2>💌 Tell Me About Us</h2>
+
+    <p>I would love to hear your memories ❤️</p>
+
+  <form action="https://formsubmit.co/mhmdfrh0119@gmail.com" method="POST">
+
+    <input type="hidden" name="_subject" value="New Friendship Memory ❤️">
+    <input type="hidden" name="_template" value="table">
+
+
+        <label>What's your name?</label>
+        <input type="text" name="name" placeholder="Enter your name..." required>
+
+        <label>When did you first meet me?</label>
+        <input type="text" name="meeting" placeholder="Tell me when..." required>
+
+        <label>If time went back, would you choose to know me again?</label>
+        <select name="choose" required>
+            <option value="">Choose your answer</option>
+            <option>Of course! ❤️</option>
+            <option>Definitely, without hesitation!</option>
+            <option>Maybe 😂</option>
+        </select>
+
+        <label>What's your favorite memory with me?</label>
+        <textarea name="memory" placeholder="Tell me your favorite moment..." required></textarea>
+
+        <label>Anything you want to tell me?</label>
+        <textarea name="message" placeholder="Write me something..."></textarea>
+
+        <button type="submit">Send My Answers ❤️</button>
+
+    </form>
+
+</section>
+    <footer>
+    Made with ❤️ by Mohamed Farah
+    <br>
+    صنع بكل حب ❤️
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

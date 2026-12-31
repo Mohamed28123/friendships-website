@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff5f7;
+    color: #49343c;
+}
+
+nav {
+    padding: 25px 8%;
+    text-align: center;
+    background: white;
+}
+
+nav h2 {
+    color: #e76f91;
+    font-size: 25px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #fff0f3,
+        #ffe0e9,
+        #fff5f7
+    );
+}
+
+.content {
+    max-width: 750px;
+}
+
+.small-text {
+    color: #e76f91;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    display: block;
+    color: #e76f91;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 2;
+    color: #705963;
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 16px 32px;
+    border: none;
+    border-radius: 30px;
+    background: #e76f91;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c94f75;
+    transform: translateY(-4px);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: white;
+    color: #e76f91;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+}
+.memories {
+    padding: 70px 20px;
+    text-align: center;
+    background: white;
+}
+
+.memories h2 {
+    font-size: 35px;
+    color: #e76f91;
+    margin-bottom: 15px;
+}
+
+.memories > p {
+    margin-bottom: 35px;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 20px 0 10px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #f0bdcd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 25px;
+    width: 100%;
+}
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 10;
+    animation: floatHeart linear forwards;
+}
+
+@keyframes floatHeart {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+/* Arabic language styling */
+
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .content {
+    text-align: center;
+}
+
+html[dir="rtl"] form {
+    text-align: right;
+}
+
+html[dir="rtl"] form input,
+html[dir="rtl"] form textarea,
+html[dir="rtl"] form select {
+    text-align: right;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html[dir="rtl"] .small-text {
+    letter-spacing: 1px;
+}
+
+/* Smooth page scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better button animation */
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* Mobile improvements */
+
+@media (max-width: 600px) {
+
+    nav h2 {
+        font-size: 19px;
+    }
+
+    .memories h2 {
+        font-size: 27px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+.main-title {
+    font-family: 'Georgia', serif;
+    font-size: 55px;
+    font-weight: 800;
+    line-height: 1.4;
+    color: #a83259;
+    text-align: center;
+    letter-spacing: -1px;
+    animation: titleAppear 1.2s ease;
+}
+
+.main-title span {
+    display: block;
+    color: #ed7099;
+    text-shadow: 0 4px 15px rgba(237, 112, 153, 0.2);
+    margin-top: 8px;
+}
+
+@keyframes titleAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .main-title {
+        font-size: 34px;
+    }
+}
+.main-title {
+    animation: titleAppear 1.5s ease-out;
+}
+
+.main-title span {
+    animation: subtitleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes subtitleGlow {
+    from {
+        text-shadow: 0 0 5px rgba(237, 112, 153, 0.2);
+    }
+
+    to {
+        text-shadow: 0 0 18px rgba(237, 112, 153, 0.6);
+    }
+}
